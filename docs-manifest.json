@@ -2,7 +2,7 @@
   "repo": "smilinTux/skrsi",
   "branch": "main",
   "path": "docs",
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "note": "Committed fallback for the /docs viewer when the GitHub Contents API is unavailable or rate-limited. Regenerate from: python docs-manifest-gen.py smilinTux/skrsi --out docs-manifest.json",
   "docs": [
     {
@@ -19,11 +19,11 @@
     },
     {
       "name": "CONFORMANCE.md",
-      "title": "CONFORMANCE"
+      "title": "Conformance"
     },
     {
       "name": "CONTRACTS.md",
-      "title": "CONTRACTS"
+      "title": "Public contract catalog"
     },
     {
       "name": "INSTANCE-MODEL.md",
